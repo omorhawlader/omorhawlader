@@ -165,11 +165,11 @@ def ball(r=22):
 
 TX, TY = 330, 84  # terminal top-left
 cc = [  # (second, kind, name, text)
-    (2.2, "tool", "Read", "src/billing/webhooks.ts"),
+    (2.2, "tool", "Read", "billing/webhooks"),
     (2.9, "out", "", "Read 214 lines"),
-    (3.9, "tool", "Update", "src/billing/webhooks.ts"),
+    (3.9, "tool", "Update", "billing/webhooks"),
     (4.6, "diff", "", "+42 −8  retries, signature check, idempotency"),
-    (5.8, "tool", "Bash", "bun test billing"),
+    (5.8, "tool", "Bash", "make test"),
     (6.6, "ok", "", "128 pass · 0 fail"),
     (8.2, "rev", "Review", "evals + security"),
     (9.2, "ok", "", "0 blocking issues · 2 notes fixed"),
