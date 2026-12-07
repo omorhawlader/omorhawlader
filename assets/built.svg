@@ -30,8 +30,8 @@
   <g transform="translate(431,136)"><g class="card" style="animation-delay:0.46s">
     <rect x=".5" y=".5" width="418" height="123" rx="12" fill="#0d1117" stroke="#30363d"/>
     <rect class="glow" style="animation-delay:2.1s" x="18" y="0" width="383" height="2" fill="#79c0ff"/>
-    <circle cx="27" cy="32" r="5" fill="#79c0ff"/><text x="42" y="37.5" class="f t">AI App &amp; Site Builder Engine</text><text x="22" y="63" class="f d"><tspan font-weight="700" fill="#e6edf3">Prompt → plan → code → publish.</tspan></text><text x="22" y="83" class="f d"><tspan font-style="italic" fill="#f0a27f">Line-level edits</tspan>, multi-model.</text>
-    <text x="22" y="107" class="m k" fill="#79c0ff">Bun · TypeScript · 600+ commits</text>
+    <circle cx="27" cy="32" r="5" fill="#79c0ff"/><text x="42" y="37.5" class="f t">AI React Micro-App Builder</text><text x="22" y="63" class="f d"><tspan font-weight="700" fill="#e6edf3">Prompt → a live React micro-app.</tspan></text><text x="22" y="83" class="f d"><tspan font-style="italic" fill="#f0a27f">Headless backend, fully automatic.</tspan></text>
+    <text x="22" y="107" class="m k" fill="#79c0ff">data · payments · MCP · 600+ commits</text>
   </g></g>
   <g transform="translate(0,272)"><g class="card" style="animation-delay:0.58s">
     <rect x=".5" y=".5" width="418" height="123" rx="12" fill="#0d1117" stroke="#30363d"/>

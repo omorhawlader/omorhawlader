@@ -42,13 +42,13 @@
       "tag": "FastAPI · OpenAI · Anthropic · Groq"
     },
     {
-      "title": "AI App & Site Builder Engine",
+      "title": "AI React Micro-App Builder",
       "color": "#79c0ff",
       "lines": [
-        "**Prompt → plan → code → publish.**",
-        "*Line-level edits*, multi-model."
+        "**Prompt → a live React micro-app.**",
+        "*Headless backend, fully automatic.*"
       ],
-      "tag": "Bun · TypeScript · 600+ commits"
+      "tag": "data · payments · MCP · 600+ commits"
     },
     {
       "title": "Workflow Automation",

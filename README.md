@@ -24,7 +24,7 @@
 ### What I have built
 
 <p align="center">
-  <img src="./assets/built.svg" width="100%" alt="Full B2B SaaS platform, funnel and page builder, AI funnel builder, AI app and site builder engine, workflow automation, AI agents and MCP servers, payments and security, infra and quality" />
+  <img src="./assets/built.svg" width="100%" alt="Full B2B SaaS platform, funnel and page builder, AI funnel builder, AI React micro-app builder with an automatic headless backend, workflow automation, AI agents and MCP servers, payments and security, infra and quality" />
 </p>
 
 <p align="center">
