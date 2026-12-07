@@ -1,0 +1,44 @@
+name: Update profile
+
+# Rebuilds the SVG cards: once a day for the live contribution number,
+# and right away when data.json or gen.py changes.
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data.json", "gen.py", "scripts/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch live numbers
+        # A GitHub hiccup must not break the page: keep the old number and go on.
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python scripts/fetch_stats.py
+      - name: Build SVGs
+        run: python gen.py
+      - name: Commit if something changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json assets
+          git diff --cached --quiet || git commit -m "chore: refresh profile numbers"
+          git push

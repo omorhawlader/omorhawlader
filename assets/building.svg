@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="300" viewBox="0 0 850 300" role="img" aria-label="Currently building: AI App Builder">
+  <style>
+    .f{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    
+    .ring{transform-origin:58px 46px;animation:ring 1.8s ease-out infinite}
+    @keyframes ring{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+    .step{opacity:.28;animation:step 10s infinite}@keyframes step{0%,18%{opacity:1}22%,100%{opacity:.28}}
+    .tick{opacity:0;animation:tick 10s infinite}@keyframes tick{0%,18%{opacity:1}22%,100%{opacity:0}}
+    .border{stroke-dasharray:140 1860;animation:run 6s linear infinite}@keyframes run{to{stroke-dashoffset:-2000}}
+    .glook{animation:gl 12s cubic-bezier(.6,0,.3,1) infinite}
+    @keyframes gl{0%,14%{transform:translate(0,0)}17%,28%{transform:translate(-3.4px,.4px)}31%,40%{transform:translate(-.6px,.6px)}43%,54%{transform:translate(-4.6px,-2.6px)}57%,66%{transform:translate(-1px,-3px)}69%,78%{transform:translate(2.4px,.6px)}81%,88%{transform:translate(-2.4px,.6px)}91%,100%{transform:translate(0,0)}}
+    .gtilt{transform-box:fill-box;transform-origin:50% 100%;animation:gt 12s cubic-bezier(.6,0,.3,1) infinite}
+    @keyframes gt{0%,14%{transform:rotate(-3deg)}17%,40%{transform:rotate(-1deg)}43%,60%{transform:rotate(4deg)}63%,74%{transform:rotate(0)}77%,86%{transform:rotate(-4deg)}90%,100%{transform:rotate(-3deg)}}
+    .gblink{transform-box:fill-box;transform-origin:center;animation:gbl 4.3s infinite}@keyframes gbl{0%,91%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
+    .gbob{transform-box:fill-box;transform-origin:50% 100%;animation:gbob 3.4s ease-in-out infinite}@keyframes gbob{0%,100%{transform:scale(1)}50%{transform:scale(1.02,.97)}}
+
+  </style>
+  <defs>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3fb950"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#7c5cff"/></linearGradient>
+    <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="c"><rect width="850" height="300" rx="16"/></clipPath><clipPath id="bar"><rect x="40" y="204" width="380" height="8" rx="4"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="850" height="300" fill="#0d1117"/>
+    <rect x=".5" y=".5" width="849" height="299" rx="16" fill="none" stroke="#30363d"/>
+    <rect x=".5" y=".5" width="849" height="299" rx="16" fill="none" stroke="url(#bd)" stroke-width="2" class="border" pathLength="2000"/>
+    <g transform="translate(0,26)">
+    <circle class="ring" cx="58" cy="46" r="7" fill="none" stroke="#3fb950" stroke-width="2"/><circle cx="58" cy="46" r="6" fill="#3fb950"/>
+    <text x="76" y="51" class="f" font-size="13" font-weight="700" fill="#3fb950" letter-spacing="1.5">LIVE · CURRENTLY BUILDING</text>
+    <text x="40" y="98" class="f" font-size="34" font-weight="800" fill="#e6edf3" letter-spacing="-.5">AI App Builder</text>
+    <text x="40" y="128" class="f" font-size="15" fill="#8b949e">Describe an app in plain words. A team of AI agents plans it,</text>
+    <text x="40" y="149" class="f" font-size="15" fill="#8b949e">writes the code, checks it, and publishes a real working app,</text>
+    <text x="40" y="170" class="f" font-size="15" fill="#8b949e">with its own data, payments and MCP access.</text>
+    <text x="40" y="196" class="m" font-size="12" fill="#6e7681">lead engineer · agents + MCP tools + eval gates</text>
+    <rect x="40" y="204" width="380" height="8" rx="4" fill="#21262d"/>
+    <g clip-path="url(#bar)">
+      <rect x="40" y="204" width="300" height="8" fill="url(#bd)"><animate attributeName="width" values="250;330;250" dur="5s" repeatCount="indefinite"/></rect>
+      <rect x="-120" y="204" width="120" height="8" fill="url(#sh)"><animate attributeName="x" values="-120;440" dur="2.2s" repeatCount="indefinite"/></rect>
+    </g>
+    </g>
+    <g transform="translate(0,62)">
+    <rect x="470" y="34" width="346" height="182" rx="12" fill="#010409" stroke="#30363d"/>
+    <circle cx="490" cy="54" r="5" fill="#f85149"/><circle cx="506" cy="54" r="5" fill="#d29922"/><circle cx="522" cy="54" r="5" fill="#3fb950"/>
+    <text x="548" y="58" class="m" font-size="11" fill="#6e7681">agent run</text>
+    <g class="m" font-size="13"><g class="step" style="animation-delay:0s"><text x="490" y="92" fill="#22d3ee">›</text><text x="508" y="92" fill="#e6edf3">read the prompt</text><text class="tick" style="animation-delay:0s" x="780" y="92" fill="#3fb950">●</text></g><g class="step" style="animation-delay:2s"><text x="490" y="118" fill="#22d3ee">›</text><text x="508" y="118" fill="#e6edf3">plan pages &amp; data</text><text class="tick" style="animation-delay:2s" x="780" y="118" fill="#3fb950">●</text></g><g class="step" style="animation-delay:4s"><text x="490" y="144" fill="#22d3ee">›</text><text x="508" y="144" fill="#e6edf3">write React code</text><text class="tick" style="animation-delay:4s" x="780" y="144" fill="#3fb950">●</text></g><g class="step" style="animation-delay:6s"><text x="490" y="170" fill="#22d3ee">›</text><text x="508" y="170" fill="#e6edf3">live preview + checks</text><text class="tick" style="animation-delay:6s" x="780" y="170" fill="#3fb950">●</text></g><g class="step" style="animation-delay:8s"><text x="490" y="196" fill="#22d3ee">›</text><text x="508" y="196" fill="#e6edf3">publish the app</text><text class="tick" style="animation-delay:8s" x="780" y="196" fill="#3fb950">●</text></g></g>
+    </g>
+    <g transform="translate(784,80)"><defs>
+    <radialGradient id="gb" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#f1f1f1"/><stop offset=".85" stop-color="#cfcfcf"/><stop offset="1" stop-color="#a3a3a3"/></radialGradient>
+    <radialGradient id="gsh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="0" cy="16.5" rx="12.8" ry="2.5" fill="url(#gsh)"/>
+  <g class="gbob"><g class="gtilt">
+    <circle cx="0" cy="0" r="16" fill="url(#gb)"/>
+    <g class="glook"><g class="gblink">
+      <rect x="-7.63636" y="1.45455" width="2.90909" height="6.90909" rx="1.45455" fill="#0b0b0b" transform="rotate(8 -6.18182 4.87273)"/>
+      <rect x="-1.81818" y="2.18182" width="2.90909" height="6.90909" rx="1.45455" fill="#0b0b0b" transform="rotate(8 -0.363636 5.6)"/>
+    </g></g>
+  </g></g></g>
+  </g>
+</svg>

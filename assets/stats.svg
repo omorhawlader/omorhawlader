@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="110" viewBox="0 0 850 110" role="img" aria-label="6 private B2B SaaS codebases, 4,000+ commits, 3,300+ contributions last year, shipping since 2020">
+  <style>
+    .f{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    
+    .n{font-size:30px;font-weight:800}.l{font-size:13px;fill:#8b949e}
+    .s{opacity:0;animation:pop .6s ease forwards}
+    @keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+  </style>
+  <rect x=".5" y=".5" width="849" height="109" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <g stroke="#21262d"><line x1="212.5" y1="22" x2="212.5" y2="88"/><line x1="425.0" y1="22" x2="425.0" y2="88"/><line x1="637.5" y1="22" x2="637.5" y2="88"/></g>
+  <g class="f" text-anchor="middle">
+    <g class="s" style="animation-delay:0.1s"><text x="106.25" y="56" class="n" fill="#d97757">6</text><text x="106.25" y="82" class="l">private B2B SaaS codebases</text></g>
+    <g class="s" style="animation-delay:0.3s"><text x="318.75" y="56" class="n" fill="#3fb950">4,200+</text><text x="318.75" y="82" class="l">commits in private repos</text></g>
+    <g class="s" style="animation-delay:0.5s"><text x="531.25" y="56" class="n" fill="#22d3ee">3,300+</text><text x="531.25" y="82" class="l">contributions last year</text></g>
+    <g class="s" style="animation-delay:0.7s"><text x="743.75" y="56" class="n" fill="#e3b341">2020</text><text x="743.75" y="82" class="l">shipping production code</text></g>
+  </g>
+</svg>

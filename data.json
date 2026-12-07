@@ -1,0 +1,252 @@
+{
+  "_help": "Edit this file, then run: python3 gen.py. Text supports **bold** and *italic*. Never put a company or brand name, email or customer name here.",
+  "stats": {
+    "codebases": 6,
+    "private_commits": 4262,
+    "contributions_last_year": 3322,
+    "since": 2020
+  },
+  "building_steps": [
+    "read the prompt",
+    "plan pages & data",
+    "write React code",
+    "live preview + checks",
+    "publish the app"
+  ],
+  "built": [
+    {
+      "title": "Full B2B SaaS Platform",
+      "color": "#d97757",
+      "lines": [
+        "**Owned it end to end:** accounts, CRM,",
+        "inbox, billing, roles. *Multi-tenant.*"
+      ],
+      "tag": "B2B · multi-tenant · 2,400+ commits"
+    },
+    {
+      "title": "Funnel & Page Builder",
+      "color": "#f78166",
+      "lines": [
+        "**Drag-and-drop editor:** sections, forms,",
+        "popups. *Built by hand, before AI.*"
+      ],
+      "tag": "1,000+ commits"
+    },
+    {
+      "title": "AI Funnel Builder",
+      "color": "#d2a8ff",
+      "lines": [
+        "**Python agents** turn a short brief",
+        "into a *full sales funnel.*"
+      ],
+      "tag": "FastAPI · OpenAI · Anthropic · Groq"
+    },
+    {
+      "title": "AI App & Site Builder Engine",
+      "color": "#79c0ff",
+      "lines": [
+        "**Prompt → plan → code → publish.**",
+        "*Line-level edits*, multi-model."
+      ],
+      "tag": "Bun · TypeScript · 600+ commits"
+    },
+    {
+      "title": "Workflow Automation",
+      "color": "#3fb950",
+      "lines": [
+        "**Triggers and multi-step flows**",
+        "over *email, SMS and WhatsApp.*"
+      ],
+      "tag": "webhooks · queues · campaigns"
+    },
+    {
+      "title": "AI Agents & MCP Servers",
+      "color": "#22d3ee",
+      "lines": [
+        "**Any AI client** can build and run",
+        "real apps, *with scoped keys.*"
+      ],
+      "tag": "MCP · tool calling · evals"
+    },
+    {
+      "title": "Payments & Security",
+      "color": "#e3b341",
+      "lines": [
+        "**Checkout, plans, webhooks.**",
+        "*160+ security fixes* shipped."
+      ],
+      "tag": "OAuth · RLS · access checks"
+    },
+    {
+      "title": "Infra & Quality",
+      "color": "#8b949e",
+      "lines": [
+        "**Eval gates, nightly E2E,** AWS deploys,",
+        "and a *Go server* for live sites."
+      ],
+      "tag": "GitHub Actions · AWS · Go"
+    }
+  ],
+  "journey": [
+    {
+      "year": "2020",
+      "title": "Pre-AI era",
+      "lines": [
+        "Large B2B apps",
+        "fully by hand"
+      ]
+    },
+    {
+      "year": "2022",
+      "title": "AI early",
+      "lines": [
+        "LLM APIs inside",
+        "real products"
+      ]
+    },
+    {
+      "year": "2023",
+      "title": "RAG",
+      "lines": [
+        "Embeddings and",
+        "vector search"
+      ]
+    },
+    {
+      "year": "2024",
+      "title": "Agents",
+      "lines": [
+        "Python agents,",
+        "tool calling"
+      ]
+    },
+    {
+      "year": "2025",
+      "title": "MCP",
+      "lines": [
+        "MCP servers for",
+        "any AI client"
+      ]
+    },
+    {
+      "year": "2026",
+      "title": "Coding agents",
+      "lines": [
+        "Claude Code end to",
+        "end, eval gates"
+      ]
+    }
+  ],
+  "foundations": [
+    {
+      "title": "Systems",
+      "lines": [
+        "how computers work:",
+        "CPU, memory, the OS"
+      ]
+    },
+    {
+      "title": "Networking",
+      "lines": [
+        "TCP/IP, HTTP, DNS,",
+        "TLS, proxies"
+      ]
+    },
+    {
+      "title": "Algorithms",
+      "lines": [
+        "data structures,",
+        "complexity"
+      ]
+    },
+    {
+      "title": "Databases",
+      "lines": [
+        "indexes, queries,",
+        "transactions"
+      ]
+    },
+    {
+      "title": "System design",
+      "lines": [
+        "caching, queues,",
+        "multi-tenant scale"
+      ]
+    }
+  ],
+  "stack": [
+    {
+      "label": "AI",
+      "color": "#d97757",
+      "items": [
+        "Claude Code",
+        "Claude API",
+        "OpenAI",
+        "Gemini",
+        "Groq",
+        "AI SDK"
+      ]
+    },
+    {
+      "label": "Agents",
+      "color": "#22d3ee",
+      "items": [
+        "Agentic AI",
+        "MCP",
+        "RAG",
+        "LangChain",
+        "Tool calling",
+        "Evals"
+      ]
+    },
+    {
+      "label": "Frontend",
+      "color": "#79c0ff",
+      "items": [
+        "React",
+        "Next.js",
+        "React Native",
+        "TypeScript",
+        "Redux",
+        "Tailwind"
+      ]
+    },
+    {
+      "label": "Backend",
+      "color": "#3fb950",
+      "items": [
+        "Node.js",
+        "Express",
+        "Bun",
+        "Python",
+        "FastAPI",
+        "Go",
+        "PHP"
+      ]
+    },
+    {
+      "label": "Data",
+      "color": "#d2a8ff",
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Supabase",
+        "Redis",
+        "Drizzle ORM"
+      ]
+    },
+    {
+      "label": "Infra",
+      "color": "#e3b341",
+      "items": [
+        "AWS",
+        "GitHub Actions",
+        "Caddy",
+        "Linux",
+        "Playwright",
+        "Vitest"
+      ]
+    }
+  ]
+}
